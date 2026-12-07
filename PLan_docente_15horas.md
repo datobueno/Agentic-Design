@@ -6,10 +6,7 @@
 
 El módulo aborda el diseño de producto digital (UI/UX) con apoyo de agentes generativos, a través del desarrollo de un producto o servicio a elección del alumnado. Cada estudiante definirá la intención de su producto, establecerá un sistema de diseño, diseñará el recorrido principal en Figma y lo llevará a una implementación funcional.
 
-1. ***El programa hace un uso extensivo de herramientas de IA. El alumno deberá disponer de credenciales de pago a un modelo como ChatGPT, Claude o Gemini***
-2. ***El alumno deberá disponer de credenciales de Figma Professional o Education.*** 
-3. ***Servicios adicionales de pago recomendables, pero no obligatorios, Mobbin y Refero Plus.***
-4. ***No se requiere de conocimienots de programación de ningún tipo.***
+***El programa hace un uso extensivo de herramientas de IA. Se recomienda disponer de credenciales de pago a un modelo como ChatGPT, Claude o Gemini y a Figma Professional o Education. Servicios adicionales de pago recomendables, pero no obligatorios, Mobbin y Refero Plus.***
 
 ## Objetivos
 
@@ -28,21 +25,18 @@ El enfoque de las sesiones es el de un taller proyectual. Partiremos de un proye
 
 ### 1ª sesión: Contexto estratégico I: Intención y público del producto
 
-**Previo a la sesión:** El alumno tendrá que venir con una idea de producto y experiencia que servirá como hilo conductor de todo el curso. Las ideas deberán poder desarrollarse medinate lenguajes web HTML, css y javascript. Pasarelas de pago y autenticaciones quedan fuera del encaje del curso.
+**Previo a la sesión:** El alumno tendrá que venir con una idea de producto y experiencia que servirá como hilo conductor de todo el curso. Ideas sencillas que puedan desarrollarse en lenguajes HTML web. Pasarelas de pago y autenticaciones quedan fuera del encaje del curso.
 
-- Configurar el espacio de trabajo en Obsidian o en el IDE (Visual Studio, Cursor, etc) elegido.
-- Introducción a la interfaz de los IDE
+- Configurar el espacio de trabajo en Obsidian o en el IDE elegido y preparar dónde guardar el contexto del proyecto.
 - Partir de una intuición para definir la intención del producto con las 5W.
-- Redactará una protopersona basada en si misma o en alguien que conozca.
-- Se introducirá el artefacto Skill. Estructura y uso.
-- Se utilizarán skills para mejorar la estructura de la protopersona.
+- Redactará una protopersona con las hipótesis de partida y se mejorará a través de skills.
 - Revisar si el contexto explica con claridad a quién se dirige el producto, qué problema pretende resolver y por qué merece la pena abordarlo.
 
-**Resultado de la sesión:** espacio de trabajo con las 5W y una primera protopersona.
+**Resultado de la sesión:** contexto del producto que un agente puede usar para diseñar y recomendar ideas.
 
 ### 2ª sesión: Contexto estratégico para agentes II: Competidores, problemas y Jobs to Be Done
 
-- Uso del MCP Firecrawl para realizar un análisis competitivo simple y extraer oportunidades para el producto.
+- Uso del MCP Firecrawl para realizar un análisis competitivo simple y extraer oportunidades de mejora de nuestro producto.
 - Formular enunciados de problema y Jobs to Be Done (JTBD) con ayuda de skills
 - Elegir el JTBD que guiará el recorrido principal.
 
@@ -52,7 +46,7 @@ El enfoque de las sesiones es el de un taller proyectual. Partiremos de un proye
 
 ### 3ª sesión: Creación del sistema de diseño I: Estilos y variables
 
-**Previo a la sesión:** El alumno tendrá que traer una recopilación de capturas de interfaces que sirvan de referencia para el brand
+**Previo a la sesión:** El alumno tendrá que traer una recopilación de capturas de interfaces que sirvan de referencia brand
 
 - Explorar referencias visuales con Mobbin o Refero mediante MCP y seleccionar criterios de interfaz aplicables al producto.
 - Definir en Figma los estilos y variables básicos de color, tipografía y espaciado a partir de esos criterios.
