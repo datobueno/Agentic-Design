@@ -6,7 +6,10 @@
 
 El módulo aborda el diseño de producto digital (UI/UX) con apoyo de agentes generativos, a través del desarrollo de un producto o servicio a elección del alumnado. Cada estudiante definirá la intención de su producto, establecerá un sistema de diseño, diseñará el recorrido principal en Figma y lo llevará a una implementación funcional.
 
-***El programa hace un uso extensivo de herramientas de IA. Se recomienda disponer de credenciales de pago a un modelo como ChatGPT, Claude o Gemini y a Figma Professional o Education. Servicios adicionales de pago recomendables, pero no obligatorios, Mobbin y Refero Plus.***
+1. ***El programa hace un uso extensivo de herramientas de IA. El alumno deberá disponer de credenciales de pago a un modelo como ChatGPT, Claude o Gemini***
+2. ***El alumno deberá disponer de credenciales de Figma Professional o Education.***
+3. ***Servicios adicionales de pago recomendables, pero no obligatorios, Mobbin y Refero Plus.***
+4. ***No se requiere de conocimienots de programación de ningún tipo.***
 
 ## Objetivos
 
