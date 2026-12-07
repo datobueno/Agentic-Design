@@ -1,6 +1,6 @@
 # Curso Agentic Product Design  (UI/UX)
 
-**Formato:** 10 sesiones de 1 h 30 min.
+**Duración:** 15 horas
 
 ## Introducción
 
