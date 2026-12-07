@@ -70,7 +70,7 @@ El enfoque de las sesiones es el de un taller proyectual. Partiremos de un proye
 ### 5ª sesión: Entidades de producto
 
 - Revisar el JTBD y el recorrido principal para identificar la información que necesita el producto.
-- Identificar las entidades y diseñarlas mediante skills para posteriormente editarlas a mano.
+- Identificar las entidades con ayuda del agente y  diseñarlas
 - Comprobar que cumplen con las necesidades del JTDB
 
 **Resultado de la sesión:** primeros elementos visuales complejos del producto que servirán como contexto para que el agente aprenda los patrones de diseño que deberá seguir.
