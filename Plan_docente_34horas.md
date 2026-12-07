@@ -68,6 +68,8 @@ El alumnado trabajará sobre un proyecto propio organizado en cinco bloques:
 
 ### 1ª sesión: Contexto estratégico
 
+<!--Quizás convienen que hagan solo un JTDB y que entren rapido a diseñar. Y uan vez tengan echas las foundations escribir mas JTBD-->
+
 **Previo a la sesión:** el alumnado deberá acudir a al primera sesión con una idea de proyecto. Esta idea servirá como hilo conductor de todo el curso. No hace falta que esté desarrollada. 
 
 En la primera sesión formará, a tarvés de un trabajo manual, crearemos un contexto del que los agentes se beneficiarán en las sesiones posteriores. El alumnado partirá desde una intuición para definir la intención de un producto. Organizará en Obsidian, o en su IDE de confianza, el contexto que los agentes utilizarán para entender la motivación, la intención y las hipótesis de negocio que hay detrás.
@@ -104,6 +106,8 @@ Estructurar las decisiones de UI de manera que puedan ser comprendidas y utiliza
 **Resultado de la sesión:** sistema de diseño simple, documentado, creado y reinterpretable por agentes.
 
 ### 4ª sesión: Entidades y modelo de datos
+
+<!--valorar poner primero los patrones y luego las entidades.-->
 
 Transformar el recorrido de usuario en flujo interactivo con las entidades básicas ya diseñadas e implementadas.
 
